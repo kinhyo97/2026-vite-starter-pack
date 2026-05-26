@@ -1,0 +1,13 @@
+.ui-card {
+  padding: 1.5rem;
+  border: 1px solid var(--color-border-default);
+  border-radius: 1.25rem;
+  background-color: var(--color-surface-elevated);
+  box-shadow: var(--shadow-elevated);
+  backdrop-filter: blur(10px);
+}
+
+.ui-card h2,
+.ui-card h3 {
+  margin-top: 0;
+}

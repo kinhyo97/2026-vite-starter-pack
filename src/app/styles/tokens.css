@@ -1,0 +1,39 @@
+:root {
+  /* primitive */
+  --color-slate-950: #172033;
+  --color-slate-800: #31415f;
+  --color-slate-700: #53627c;
+  --color-slate-600: #66758f;
+  --color-slate-300: #d7e0f5;
+  --color-slate-200: #e8eefc;
+  --color-slate-100: #eef4ff;
+  --color-white: #ffffff;
+  --color-blue-700: #2d5bff;
+  --color-blue-600: #3b5ccc;
+  --color-blue-100: #f7f9fc;
+  --color-red-200: #f0c2c2;
+  --color-red-50: #fff6f6;
+  --shadow-blue-lg: 0 18px 50px rgba(32, 64, 128, 0.08);
+  --glass-white-85: rgba(255, 255, 255, 0.85);
+
+  /* semantic */
+  --color-text-primary: var(--color-slate-950);
+  --color-text-secondary: var(--color-slate-700);
+  --color-text-muted: var(--color-slate-600);
+  --color-text-on-accent: var(--color-white);
+  --color-surface-page: var(--color-white);
+  --color-surface-elevated: var(--glass-white-85);
+  --color-surface-code: var(--color-slate-200);
+  --color-surface-danger: var(--color-red-50);
+  --color-border-default: var(--color-slate-300);
+  --color-border-danger: var(--color-red-200);
+  --color-accent-primary: var(--color-blue-700);
+  --color-accent-secondary: var(--color-blue-600);
+  --shadow-elevated: var(--shadow-blue-lg);
+  --background-page: radial-gradient(
+    circle at top,
+    var(--color-slate-100) 0%,
+    var(--color-blue-100) 42%,
+    var(--color-surface-page) 100%
+  );
+}
